@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="assets/img/symbris-mark.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Symbris Global — Beyond Events. Into Experiences.</title>
+  <meta name="description" content="Symbris Global — a world of business, communities and experiences. Discover and book conferences, summits and festivals across India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tw-config.js"></script>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="home" class="bg-ink-950 font-sans text-slate-200 antialiased">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- ============ HERO (featured event) ============ -->
+    <section class="relative isolate min-h-[100svh] overflow-hidden pt-28">
+      <img id="heroImg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover" onerror="this.style.display='none'">
+      <div class="hero-overlay absolute inset-0 -z-10"></div>
+      <div class="dot-grid pointer-events-none absolute inset-0 -z-10 opacity-40 [mask-image:linear-gradient(to_bottom,black,transparent_70%)]"></div>
+      <div class="orb orb-a -z-10" aria-hidden="true"></div><div class="orb orb-b -z-10" aria-hidden="true"></div>
+
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-6 sm:px-6 lg:grid-cols-12 lg:px-8 lg:pt-14">
+        <div class="lg:col-span-7">
+          <p class="enter inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/5 py-1.5 pl-1.5 pr-5 backdrop-blur" style="--i:0">
+            <span data-logo-mark data-animate class="block h-9 w-9 rounded-full bg-ink-900/80 p-1" aria-hidden="true"></span>
+            <span class="font-display text-xs font-semibold uppercase tracking-[0.34em] text-white">Symbris Global</span>
+          </p>
+          <h1 class="mt-7 font-display text-[2.7rem] font-bold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-[4.6rem]"><span class="mask-line"><span style="--dl:180ms">Beyond Events.</span></span><span class="mask-line"><span class="grad-gold" style="--dl:330ms">Into Experiences.</span></span></h1>
+          <p class="enter mt-6 max-w-xl text-lg leading-relaxed text-slate-300 sm:text-xl" style="--i:3">A world of business, communities and experiences. We bring people together at conferences, summits and festivals across India.</p>
+          <div class="enter mt-8 flex flex-wrap items-center gap-3" style="--i:4">
+            <a href="#upcoming" class="btn-shine inline-flex min-h-[52px] items-center gap-2 rounded-2xl bg-gold-400 px-7 text-base font-semibold text-ink-950 shadow-[0_12px_30px_-10px_rgba(245,184,61,.6)] hover:bg-gold-300">Explore events <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></a>
+            <a href="#organizers" class="btn-shine inline-flex min-h-[52px] items-center gap-2 rounded-2xl border border-white/20 bg-white/5 px-6 text-base font-semibold text-white backdrop-blur hover:bg-white/10">Host an event with us <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></a>
+          </div>
+          <ul class="enter mt-10 grid max-w-xl grid-cols-3 gap-3 border-t border-white/10 pt-6" style="--i:5" aria-label="What we bring together">
+            <li class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-2.5"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-500/15 text-brand-300"><i data-lucide="briefcase" class="h-5 w-5" aria-hidden="true"></i></span><span class="text-sm font-semibold text-white">Business</span></li>
+            <li class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-2.5"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/10 text-white"><i data-lucide="users" class="h-5 w-5" aria-hidden="true"></i></span><span class="text-sm font-semibold text-white">Communities</span></li>
+            <li class="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-2.5"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gold-400/15 text-gold-300"><i data-lucide="sparkles" class="h-5 w-5" aria-hidden="true"></i></span><span class="text-sm font-semibold text-white">Experiences</span></li>
+          </ul>
+        </div>
+
+        <div class="enter lg:col-span-5" style="--i:4">
+          <div class="grad-border card-glow relative rounded-[32px] bg-ink-900/75 p-6 backdrop-blur-xl sm:p-8">
+            <a id="heroBadge" href="#" class="inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1.5 pl-1.5 pr-4 text-xs font-medium text-slate-200 transition hover:bg-white/10">
+              <span class="rounded-full bg-gold-400 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-ink-950">Featured</span><span id="heroMeta" class="truncate">Loading…</span>
+            </a>
+            <h2 id="heroTitle" class="mt-5 font-display text-2xl font-bold leading-tight text-white sm:text-3xl">&nbsp;</h2>
+            <p id="heroTag" class="mt-2 text-sm leading-relaxed text-slate-400"></p>
+            <div id="heroCountdown" class="mt-6 grid grid-cols-4 gap-2 sm:gap-3" aria-label="Countdown to event start"></div>
+            <dl class="mt-5 grid grid-cols-3 gap-3 border-t border-white/10 pt-4">
+              <div><dt class="text-[11px] uppercase tracking-wider text-slate-400">Where</dt><dd id="heroWhere" class="mt-1 text-sm font-semibold text-white"></dd></div>
+              <div><dt class="text-[11px] uppercase tracking-wider text-slate-400">When</dt><dd id="heroWhen" class="mt-1 text-sm font-semibold text-white"></dd></div>
+              <div><dt class="text-[11px] uppercase tracking-wider text-slate-400">From</dt><dd id="heroFrom" class="mt-1 text-sm font-semibold text-white tnum"></dd></div>
+            </dl>
+            <div class="mt-5 rounded-2xl border border-white/10 bg-white/5 p-4">
+              <div class="flex items-center justify-between text-sm"><span class="text-slate-300">Tickets sold</span><span id="heroSold" class="font-semibold text-white tnum"></span></div>
+              <div class="mt-2 h-2 overflow-hidden rounded-full bg-white/10"><div id="heroBar" class="h-full rounded-full bg-gradient-to-r from-brand-500 via-fuchsia-500 to-gold-400" style="width:0%"></div></div>
+            </div>
+            <a id="heroCta" href="#" class="btn-shine mt-5 inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-2xl bg-accent-500 px-7 text-base font-semibold text-ink-950 shadow-cta hover:bg-accent-400">Get tickets <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></a>
+            <p class="mt-3 flex items-center gap-2 text-xs text-slate-400"><i data-lucide="shield-check" class="h-4 w-4 shrink-0 text-money-400" aria-hidden="true"></i>Payment held in Symbris Global escrow until the event happens</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- search -->
+      <div class="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">
+        <form id="searchForm" action="#upcoming" class="enter grid gap-3 rounded-3xl border border-white/10 bg-ink-900/80 p-3 backdrop-blur-xl sm:grid-cols-[1fr_auto_auto_auto]" role="search" style="--i:6">
+          <label class="relative flex items-center"><span class="sr-only">Search events</span><i data-lucide="search" class="pointer-events-none absolute left-4 h-5 w-5 text-slate-400" aria-hidden="true"></i><input name="q" type="search" placeholder="Search summits, festivals, speakers…" class="min-h-[52px] w-full rounded-2xl border border-transparent bg-white/5 pl-12 pr-4 text-white placeholder:text-slate-500 focus:border-brand-400 focus:outline-none"></label>
+          <label><span class="sr-only">City</span><select name="city" id="citySel" class="min-h-[52px] w-full rounded-2xl border border-transparent bg-white/5 px-4 text-white focus:border-brand-400 sm:w-44"><option value="">All cities</option></select></label>
+          <label><span class="sr-only">Category</span><select name="cat" id="catSel" class="min-h-[52px] w-full rounded-2xl border border-transparent bg-white/5 px-4 text-white focus:border-brand-400 sm:w-44"><option value="">All categories</option></select></label>
+          <button class="btn-shine inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl bg-brand-600 px-7 font-semibold text-white hover:bg-brand-500">Find events <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ TICKER (dmg-style event strip) ============ -->
+    <section aria-label="Upcoming events ticker" class="marquee overflow-hidden border-y border-white/10 bg-ink-900 py-4">
+      <div id="ticker" class="marquee-track gap-10"></div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="relative bg-ink-950 py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-end">
+          <div class="reveal" data-reveal="left"><p class="text-sm font-semibold uppercase tracking-[0.2em] text-brand-300">Accelerating experiences</p><h2 class="mt-3 font-display text-4xl font-bold leading-tight text-white sm:text-5xl">Face-to-face events,<br>run end-to-end.</h2></div>
+          <p class="reveal max-w-xl text-lg leading-relaxed text-slate-400" data-reveal="right">From a 300-seat design meetup to a 10,000-person music festival — we list, market, sell and settle. Attendees get a single trusted checkout. Organisers get guaranteed, transparent payouts.</p>
+        </div>
+        <dl id="stats" class="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 lg:grid-cols-4"></dl>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section class="bg-ink-950 pb-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-wrap items-end justify-between gap-3" data-reveal="blur"><h2 class="font-display text-3xl font-bold text-white sm:text-4xl">Our core sectors</h2><p class="text-sm text-slate-400">Business, communities and experiences — pick your room.</p></div>
+        <div id="cats" class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6"></div>
+      </div>
+    </section>
+
+    <!-- ============ UPCOMING ============ -->
+    <section class="relative bg-ink-900 py-20">
+      <div class="dot-grid pointer-events-none absolute inset-0 opacity-30"></div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="reveal" data-reveal="blur"><p class="text-sm font-semibold uppercase tracking-[0.2em] text-accent-400">On sale now</p><h2 class="mt-3 font-display text-4xl font-bold text-white sm:text-5xl">Upcoming events</h2></div>
+          <!-- VIEW ALL HIDDEN: events page not published yet. <a href="events.html" class="btn-shine inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-white/15 px-5 text-sm font-semibold text-white hover:bg-white/5">View all events <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a> -->
+        </div>
+        <div id="upcoming" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS / MONEY FLOW ============ -->
+    <section id="how" class="scroll-mt-24 bg-ink-950 py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center reveal" data-reveal="blur"><p class="text-sm font-semibold uppercase tracking-[0.2em] text-brand-300">How it works</p><h2 class="mt-3 font-display text-4xl font-bold text-white sm:text-5xl">One checkout. <span class="grad-text">Zero guesswork.</span></h2><p class="mt-4 text-lg text-slate-400">Book in under a minute with UPI, cards or net banking. Your money is protected until the show goes on.</p></div>
+        <ol class="mt-14 grid gap-6 md:grid-cols-3">
+          <li class="step-card card-glow reveal rounded-3xl border border-white/10 bg-ink-800/60 p-7"><div class="spot"></div><span class="step-num" aria-hidden="true">01</span><span class="step-icon relative grid h-12 w-12 place-items-center rounded-2xl bg-brand-600/20 text-brand-300"><i data-lucide="search" class="h-6 w-6" aria-hidden="true"></i></span><h3 class="mt-5 font-display text-xl font-semibold text-white">1. Discover</h3><p class="mt-2 text-slate-400">Browse verified events by city, sector or date. Every listing is reviewed by our team before it goes live.</p></li>
+          <li class="step-card card-glow reveal rounded-3xl border border-white/10 bg-ink-800/60 p-7"><div class="spot"></div><span class="step-num" aria-hidden="true">02</span><span class="step-icon relative grid h-12 w-12 place-items-center rounded-2xl bg-accent-500/15 text-accent-400"><i data-lucide="credit-card" class="h-6 w-6" aria-hidden="true"></i></span><h3 class="mt-5 font-display text-xl font-semibold text-white">2. Pay securely</h3><p class="mt-2 text-slate-400">Pay once to Symbris Global. You get a GST invoice and an instant QR ticket — no third-party sites.</p></li>
+          <li class="step-card card-glow reveal rounded-3xl border border-white/10 bg-ink-800/60 p-7"><div class="spot"></div><span class="step-num" aria-hidden="true">03</span><span class="step-icon relative grid h-12 w-12 place-items-center rounded-2xl bg-money-500/15 text-money-400"><i data-lucide="badge-check" class="h-6 w-6" aria-hidden="true"></i></span><h3 class="mt-5 font-display text-xl font-semibold text-white">3. Show up</h3><p class="mt-2 text-slate-400">Scan in at the gate. If an event is cancelled, you are refunded automatically from escrow.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ORGANISERS ============ -->
+    <section id="organizers" class="relative scroll-mt-24 overflow-hidden bg-ink-900 py-24">
+      <div class="absolute -right-40 top-10 h-[480px] w-[480px] rounded-full bg-brand-700/30 blur-3xl" aria-hidden="true"></div>
+      <div class="relative mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div class="reveal" data-reveal="left">
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-accent-400">For organisers</p>
+          <h2 class="mt-3 font-display text-4xl font-bold leading-tight text-white sm:text-5xl">We organise & sell<br>on your behalf.</h2>
+          <p class="mt-5 text-lg leading-relaxed text-slate-400">Choose <strong class="text-white">Self-listed</strong> to run your own event with our ticketing, or <strong class="text-white">Fully managed</strong> and our team handles venue, marketing, sales and gate operations. Either way, every payment is collected on Symbris Global and settled to you transparently.</p>
+          <ul class="mt-8 space-y-3 text-slate-300">
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-money-400" aria-hidden="true"></i>Live sales dashboard & attendee exports</li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-money-400" aria-hidden="true"></i>Advance payouts up to <span id="advPct" class="font-semibold text-white">40%</span> before the event</li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-money-400" aria-hidden="true"></i>Final settlement <span id="holdDays" class="font-semibold text-white">3 days</span> after the event, straight to your bank</li>
+          </ul>
+          <button id="applyBtn" class="btn-shine mt-9 inline-flex min-h-[52px] items-center gap-2 rounded-2xl bg-accent-500 px-7 font-semibold text-ink-950 shadow-cta hover:bg-accent-400">List your event <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></button>
+        </div>
+
+        <!-- money flow -->
+        <div id="money" data-reveal="right" class="card-glow reveal scroll-mt-24 rounded-[32px] border border-white/10 bg-ink-950/70 p-6 backdrop-blur sm:p-8">
+          <div class="flex items-center justify-between"><h3 class="font-display text-lg font-semibold text-white">Where every ₹10,000 ticket goes</h3><span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-400">Live from current fees</span></div>
+          <div id="flow" class="mt-6 space-y-3"></div>
+          <p class="mt-5 text-xs leading-relaxed text-slate-500">Convenience fee and GST are paid by the attendee at checkout. Commission shown for a self-listed event; fully managed events use the managed rate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPEAKERS ============ -->
+    <section class="bg-ink-950 py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-wrap items-end justify-between gap-4" data-reveal="blur"><div><p class="text-sm font-semibold uppercase tracking-[0.2em] text-brand-300">On our stages</p><h2 class="mt-3 font-display text-4xl font-bold text-white sm:text-5xl">Meet the speakers</h2></div></div>
+        <div id="speakers" class="mt-10 grid grid-cols-2 gap-5 md:grid-cols-4"></div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="px-4 pb-24 sm:px-6 lg:px-8">
+      <div class="reveal grad-animate relative mx-auto max-w-7xl overflow-hidden rounded-[36px] grad-brand px-6 py-16 text-center sm:px-16" data-reveal="zoom">
+        <div class="orb orb-b" style="opacity:.35" aria-hidden="true"></div>
+        <div class="dot-grid absolute inset-0 opacity-30" aria-hidden="true"></div>
+        <h2 class="relative font-display text-4xl font-bold text-white sm:text-5xl">Your next big room is waiting.</h2>
+        <p class="relative mx-auto mt-4 max-w-xl text-lg text-white/85">Thousands of seats across India this season. Grab yours before the early-bird prices go.</p>
+        <div class="relative mt-8 flex flex-wrap justify-center gap-3"><a href="#upcoming" class="btn-shine inline-flex min-h-[52px] items-center gap-2 rounded-2xl bg-white px-7 font-semibold text-ink-950 hover:bg-slate-100">Browse events <i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></a><!-- MY TICKETS HIDDEN: <a href="tickets.html" class="btn-shine inline-flex min-h-[52px] items-center gap-2 rounded-2xl border border-white/40 px-7 font-semibold text-white hover:bg-white/10">My tickets</a> --></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Organiser application modal -->
+  <div id="applyModal" class="pointer-events-none fixed inset-0 z-[60] grid place-items-end opacity-0 fade sm:place-items-center" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+    <div data-close class="absolute inset-0 bg-ink-950/80 backdrop-blur-sm"></div>
+    <div class="drawer relative w-full max-w-lg translate-y-full rounded-t-3xl border border-white/10 bg-ink-900 p-6 sm:translate-y-0 sm:rounded-3xl sm:p-8">
+      <div class="flex items-start justify-between"><div><h2 id="applyTitle" class="font-display text-2xl font-bold text-white">List your event</h2><p class="mt-1 text-sm text-slate-400">Our partnerships team replies within 24 hours.</p></div><button data-close class="grid h-11 w-11 place-items-center rounded-xl border border-white/10" aria-label="Close"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button></div>
+      <form id="applyForm" class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+        <div class="sm:col-span-2"><label for="a_name" class="text-sm font-medium text-slate-200">Organisation name</label><input id="a_name" required class="mt-1.5 min-h-[48px] w-full rounded-xl border border-white/10 bg-white/5 px-4 text-white focus:border-brand-400"><p class="mt-1 hidden text-xs text-rose-400" data-err>Please enter your organisation name.</p></div>
+        <div><label for="a_contact" class="text-sm font-medium text-slate-200">Contact person</label><input id="a_contact" required autocomplete="name" class="mt-1.5 min-h-[48px] w-full rounded-xl border border-white/10 bg-white/5 px-4 text-white focus:border-brand-400"><p class="mt-1 hidden text-xs text-rose-400" data-err>Required.</p></div>
+        <div><label for="a_city" class="text-sm font-medium text-slate-200">City</label><input id="a_city" required class="mt-1.5 min-h-[48px] w-full rounded-xl border border-white/10 bg-white/5 px-4 text-white focus:border-brand-400"><p class="mt-1 hidden text-xs text-rose-400" data-err>Required.</p></div>
+        <div class="sm:col-span-2"><label for="a_type" class="text-sm font-medium text-slate-200">What are you planning?</label><input id="a_type" required placeholder="e.g. 2-day fintech conference" class="mt-1.5 min-h-[48px] w-full rounded-xl border border-white/10 bg-white/5 px-4 text-white placeholder:text-slate-500 focus:border-brand-400"><p class="mt-1 hidden text-xs text-rose-400" data-err>Tell us a little about the event.</p></div>
+        <div><label for="a_exp" class="text-sm font-medium text-slate-200">Expected attendees</label><input id="a_exp" type="number" min="50" value="500" class="mt-1.5 min-h-[48px] w-full rounded-xl border border-white/10 bg-white/5 px-4 text-white focus:border-brand-400"></div>
+        <fieldset><legend class="text-sm font-medium text-slate-200">Service</legend><div class="mt-1.5 grid grid-cols-2 gap-2"><label class="flex min-h-[48px] cursor-pointer items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sm has-[:checked]:border-brand-400 has-[:checked]:bg-brand-600/20"><input type="radio" name="a_m" value="0" class="sr-only" checked>Self-listed</label><label class="flex min-h-[48px] cursor-pointer items-center justify-center rounded-xl border border-white/10 bg-white/5 text-sm has-[:checked]:border-brand-400 has-[:checked]:bg-brand-600/20"><input type="radio" name="a_m" value="1" class="sr-only">Managed</label></div></fieldset>
+        <button class="sm:col-span-2 mt-2 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl bg-accent-500 font-semibold text-ink-950 hover:bg-accent-400">Send application</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script>
+  (function () {
+    const { $, esc, img } = UI;
+    UI.mount();
+    const s = Store.settings;
+    const events = Store.publicEvents();
+    const featured = events.find(e => e.featured) || events[0];
+
+    // hero
+    if (featured) {
+      $('#heroImg').src = featured.image; $('#heroImg').alt = '';
+      $('#heroTitle').textContent = featured.title;
+      $('#heroTag').textContent = featured.tagline;
+      $('#heroMeta').textContent = `${UI.dateRange(featured)} · ${featured.city}`;
+      $('#heroBadge').href = $('#heroCta').href = `event.html?id=${featured.id}`;
+      $('#heroWhere').textContent = featured.city;
+      $('#heroWhen').textContent = UI.dateRange(featured);
+      $('#heroFrom').textContent = Store.fmt(Store.minPrice(featured));
+      const sold = Store.eventSold(featured), cap = Store.capacity(featured);
+      $('#heroSold').textContent = `${sold.toLocaleString('en-IN')} / ${cap.toLocaleString('en-IN')}`;
+      requestAnimationFrame(() => $('#heroBar').style.width = Math.round(sold / cap * 100) + '%');
+      $('#heroBar').style.transition = 'width 1.2s cubic-bezier(.2,.7,.2,1)';
+      UI.countdown($('#heroCountdown'), featured.start + 'T09:00:00+05:30');
+    }
+
+    // filters
+    const cities = [...new Set(events.map(e => e.city))], cats = [...new Set(events.map(e => e.category))];
+    $('#citySel').insertAdjacentHTML('beforeend', cities.map(c => `<option>${esc(c)}</option>`).join(''));
+    $('#catSel').insertAdjacentHTML('beforeend', cats.map(c => `<option>${esc(c)}</option>`).join(''));
+
+    // ticker (duplicated for a seamless loop)
+    const item = e => `<a href="event.html?id=${e.id}" class="flex shrink-0 items-center gap-3 text-sm text-slate-300 hover:text-white"><span class="h-1.5 w-1.5 rounded-full bg-accent-400"></span><strong class="font-display font-semibold text-white">${esc(e.title)}</strong><span>${UI.dateRange(e)} · ${esc(e.city)}</span></a>`;
+    const strip = events.map(item).join('');
+    $('#ticker').innerHTML = `<div class="flex gap-10 pr-10">${strip}</div><div class="flex gap-10 pr-10" aria-hidden="true">${strip}</div>`;
+
+    // stats (live from store)
+    const t = Store.totals();
+    const stats = [['Events hosted', Store.events().length + 140, 'calendar-days'], ['Tickets issued', t.tickets + 48210, 'ticket'], ['Cities', 18, 'map-pinned'], ['Paid to organisers', Store.fmtShort(t.paidOut + 41200000), 'banknote']];
+    $('#stats').innerHTML = stats.map(([l, v, i]) => `<div class="stat-cell card-glow reveal bg-ink-900 p-6 sm:p-8"><div class="spot"></div><i data-lucide="${i}" class="h-6 w-6 text-brand-300" aria-hidden="true"></i><dd class="mt-4 font-display text-3xl font-bold text-white tnum sm:text-4xl" data-count="${typeof v === 'number' ? v.toLocaleString('en-IN') + '+' : v}">${typeof v === 'number' ? v.toLocaleString('en-IN') + '+' : v}</dd><dt class="mt-1 text-sm text-slate-400">${l}</dt></div>`).join('');
+
+    // categories
+    const allCats = [...new Set(['Technology', 'Business', 'Music', 'Startup', 'Design', 'Health', ...events.map(e => e.category)])];
+    $('#cats').innerHTML = allCats.map(c => {
+      const n = events.filter(e => e.category === c).length;
+      const ic = UI.CATEGORY_ICON[c] || 'sparkles';
+      return `<a href="events.html?cat=${encodeURIComponent(c)}" class="sector-card card-glow reveal group"><span class="sector-fill"></span><i data-lucide="${ic}" class="sector-wm" aria-hidden="true"></i><i data-lucide="arrow-up-right" class="sector-arrow h-5 w-5" aria-hidden="true"></i><span class="sector-icon"><i data-lucide="${ic}" class="h-6 w-6" aria-hidden="true"></i></span><span class="relative z-[1] mt-auto"><span class="block font-display text-lg font-semibold text-white">${c}</span><span class="mt-1 inline-flex items-center gap-1.5 rounded-full bg-white/5 px-2.5 py-0.5 text-xs text-slate-300"><span class="h-1.5 w-1.5 rounded-full ${n ? 'bg-money-400' : 'bg-slate-500'}"></span>${n} event${n === 1 ? '' : 's'}</span></span></a>`;
+    }).join('');
+
+    // upcoming
+    const renderUpcoming = (list, note) => {
+      $('#upcoming').innerHTML = list.length ? list.slice(0, 6).map(UI.eventCard).join('')
+        : `<div class="reveal col-span-full rounded-3xl border border-dashed border-white/15 p-10 text-center text-slate-400"><i data-lucide="search-x" class="mx-auto h-8 w-8 text-brand-300" aria-hidden="true"></i><p class="mt-3 font-semibold text-white">No events match “${esc(note)}”</p><p class="mt-1 text-sm">Try another city or category.</p></div>`;
+      UI.icons(); UI.reveal();
+    };
+    renderUpcoming(events);
+    const browse = (list, note) => { renderUpcoming(list, note); document.getElementById('upcoming').scrollIntoView({ behavior: UI.reduced ? 'auto' : 'smooth', block: 'start' }); };
+    $('#searchForm').addEventListener('submit', e => {
+      e.preventDefault(); const f = e.target, q = f.q.value.trim().toLowerCase(), city = f.city.value, cat = f.cat.value;
+      browse(events.filter(ev => (!q || [ev.title, ev.tagline, ev.city, ev.venue, ev.category].join(' ').toLowerCase().includes(q)) && (!city || ev.city === city) && (!cat || ev.category === cat)), [q, city, cat].filter(Boolean).join(', ') || 'your search');
+    });
+    document.addEventListener('landing:browse', e => { const cat = e.detail.cat; $('#catSel').value = cat; browse(cat ? events.filter(ev => ev.category === cat) : events, cat || 'all'); });
+
+    // organiser copy from settings
+    $('#advPct').textContent = s.advancePayoutPct + '%';
+    $('#holdDays').textContent = s.payoutHoldDays + ' days';
+
+    // money flow
+    const base = 10000, fee = Math.round(base * s.convenienceFeePct / 100), gst = Math.round(fee * s.gstOnFeePct / 100), paid = base + fee + gst;
+    const com = Math.round(base * s.defaultCommission / 100), gw = Math.round(paid * s.gatewayFeePct / 100);
+    const orgGets = base - com - (s.gatewayBorneBy === 'organizer' ? gw : 0);
+    const rows = [
+      ['Attendee pays', paid, 'from-brand-500 to-brand-400', 100, 'user'],
+      ['Held in Symbris Global escrow', paid, 'from-fuchsia-600 to-fuchsia-400', 100, 'lock'],
+      [`Platform commission (${s.defaultCommission}%) + fee`, com + fee, 'from-accent-600 to-accent-400', (com + fee) / paid * 100, 'percent'],
+      ['GST to government', gst, 'from-slate-500 to-slate-400', gst / paid * 100, 'landmark'],
+      [`Payment gateway (${s.gatewayFeePct}%)`, gw, 'from-rose-600 to-rose-400', gw / paid * 100, 'credit-card'],
+      ['Paid out to organiser', orgGets, 'from-money-600 to-money-400', orgGets / paid * 100, 'banknote']
+    ];
+    $('#flow').innerHTML = rows.map(([l, v, g, w, i]) => `<div><div class="flex items-center justify-between gap-3 text-sm"><span class="flex items-center gap-2 text-slate-300"><i data-lucide="${i}" class="h-4 w-4 text-slate-400" aria-hidden="true"></i>${l}</span><span class="font-mono font-medium text-white tnum">${Store.fmt(v)}</span></div><div class="mt-1.5 h-2.5 overflow-hidden rounded-full bg-white/5"><div class="bar-fill h-full rounded-full bg-gradient-to-r ${g}" style="--w:${Math.max(2, w).toFixed(1)}%"></div></div></div>`).join('');
+
+    // speakers
+    const sp = Store.db().speakers.slice(0, 8);
+    const evOf = id => events.find(e => (e.speakers || []).includes(id));
+    $('#speakers').innerHTML = sp.map(p => { const e = evOf(p.id); return UI.speakerCard(p, e ? 'Speaking at ' + e.title : ''); }).join('');
+
+    // organiser application
+    const modal = $('#applyModal');
+    $('#applyBtn').addEventListener('click', () => UI.openLayer(modal));
+    modal.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => UI.closeLayer(modal, '.drawer', 'translate-y-full')));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') UI.closeLayer(modal, '.drawer', 'translate-y-full'); });
+    $('#applyForm').addEventListener('submit', e => {
+      e.preventDefault(); let ok = true;
+      ['a_name', 'a_contact', 'a_city', 'a_type'].forEach(id => { const el = $('#' + id), err = el.parentElement.querySelector('[data-err]'); const bad = !el.value.trim(); err.classList.toggle('hidden', !bad); el.setAttribute('aria-invalid', bad); el.classList.toggle('border-rose-400', bad); if (bad && ok) { el.focus(); ok = false; } });
+      if (!ok) return;
+      Store.addApplication({ name: $('#a_name').value.trim(), contact: $('#a_contact').value.trim(), city: $('#a_city').value.trim(), type: $('#a_type').value.trim(), expected: +$('#a_exp').value || 0, email: '—', managed: e.target.a_m.value === '1' });
+      UI.closeLayer(modal, '.drawer', 'translate-y-full'); e.target.reset();
+      UI.toast('Application sent! Our partnerships team will contact you within 24 hours.');
+    });
+
+    // admin published / edited an event in another tab → show it straight away
+    window.addEventListener('storage', e => { if (e.key === Store.KEY) location.reload(); });
+
+    UI.icons(); UI.reveal();
+  })();
+  </script>
+</body>
+</html>

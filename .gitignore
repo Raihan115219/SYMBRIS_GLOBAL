@@ -1,0 +1,13 @@
+# Landing page only for now — these pages stay local until launch
+admin/
+events.html
+event.html
+tickets.html
+design-system/
+README.full.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
