@@ -8,23 +8,14 @@
 
   const CATEGORY_ICON = { Technology: 'cpu', Music: 'music-2', Business: 'briefcase-business', Startup: 'rocket', Design: 'pen-tool', Health: 'heart-pulse', Comedy: 'laugh', Sports: 'trophy' };
 
-  // Symbris Global mark: two symmetric arcs (two communities) reaching for one keystone, a bridge over the interlocked S + G
+  // Symbris Global logo (traced from the hand sketch, drawn in assets/js/logo.js).
+  // logoMark: the emblem only (dome, interlocked S + G, underline), for small spots.
+  // logoLockup: the full logo as sketched, with SYMBRIS / GLOBAL under the underline.
   function logoMark(uid = 'a', cls = 'h-full w-full', animate = false) {
-    const font = `font-family="Outfit, 'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800"`;
-    return `<svg viewBox="0 0 120 120" class="${cls}${animate ? ' sg-anim' : ''}" role="img" aria-label="Symbris Global logo"><defs>
-      <linearGradient id="sgL-${uid}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-      <linearGradient id="sgR-${uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCD34D"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
-      <linearGradient id="sgB-${uid}" gradientUnits="userSpaceOnUse" x1="26" y1="0" x2="94" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F5B83D"/></linearGradient></defs>
-      <path class="sg-arc sg-arc-l" pathLength="1" d="M12 66 A48 48 0 0 1 47.6 19.6" fill="none" stroke="url(#sgL-${uid})" stroke-width="9" stroke-linecap="round"/>
-      <path class="sg-arc sg-arc-r" pathLength="1" d="M108 66 A48 48 0 0 0 72.4 19.6" fill="none" stroke="url(#sgR-${uid})" stroke-width="9" stroke-linecap="round"/>
-      <circle class="sg-dot" cx="60" cy="18" r="5" fill="#FFFFFF"/>
-      <g class="sg-letters"><text x="72" y="100" text-anchor="middle" ${font} fill="url(#sgR-${uid})">G</text>
-      <text x="46" y="100" text-anchor="middle" ${font} fill="#FFFFFF" stroke="#0D0818" stroke-width="5" paint-order="stroke" stroke-linejoin="round">S</text></g>
-      <path class="sg-line" pathLength="1" d="M26 111 H94" stroke="url(#sgB-${uid})" stroke-width="5" stroke-linecap="round"/></svg>`;
+    return SymbrisLogo.svg({ uid, cls, animate });
   }
-  function wordmark(size = 'base') {
-    const big = size === 'lg';
-    return `<span class="leading-none"><span class="block font-display ${big ? 'text-xl' : 'text-[17px]'} font-bold tracking-[0.16em] text-white">SYMBRIS</span><span class="mt-1 block font-display ${big ? 'text-[11px]' : 'text-[9.5px]'} font-semibold tracking-[0.62em] text-gold-400">GLOBAL</span></span>`;
+  function logoLockup(uid = 'a', cls = 'h-full w-full', animate = false) {
+    return SymbrisLogo.svg({ uid, cls, animate, text: true });
   }
 
   function header() {
@@ -35,9 +26,9 @@
     <div id="scrollProg" class="fixed inset-x-0 top-0 z-[60] h-[3px] bg-gradient-to-r from-brand-500 via-fuchsia-500 to-gold-400" aria-hidden="true"></div>
     <header id="topbar" class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="mt-3 flex h-16 items-center justify-between gap-4 rounded-2xl border border-white/10 bg-ink-900/60 px-4 backdrop-blur-xl sm:px-5">
-          <a href="index.html" class="logo-link flex items-center gap-2.5 text-white" aria-label="Symbris Global home">
-            <span class="block h-10 w-10 shrink-0" aria-hidden="true">${logoMark('hd', 'h-full w-full', true)}</span>${wordmark()}
+        <div class="mt-3 flex h-[88px] items-center justify-between gap-4 rounded-2xl border border-white/10 bg-ink-900/60 px-4 backdrop-blur-xl sm:px-5">
+          <a href="index.html" class="logo-link flex items-center text-white" aria-label="Symbris Global home">
+            <span class="block h-[76px] w-[71px] shrink-0" aria-hidden="true">${logoLockup('hd', 'h-full w-full', true)}</span>
           </a>
           <!-- NAVIGATION HIDDEN: landing page only for now. Remove this comment to bring the menu back.
           <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary">
@@ -69,17 +60,18 @@
   function footer() {
     return `
     <footer class="relative border-t border-white/10 bg-ink-950">
-      <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-5 lg:px-8">
         <div class="lg:col-span-2">
-          <a href="index.html" class="logo-link inline-flex items-center gap-3 text-white" aria-label="Symbris Global home"><span class="block h-12 w-12 shrink-0" aria-hidden="true">${logoMark('ft')}</span>${wordmark('lg')}</a>
+          <a href="index.html" class="logo-link inline-flex items-center gap-3 text-white" aria-label="Symbris Global home"><span class="block h-36 w-[134px] shrink-0" aria-hidden="true">${logoLockup('ft')}</span></a>
           <p class="mt-4 font-display text-base font-semibold text-gold-400">Beyond Events. Into Experiences.</p>
-          <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">A world of business, communities and experiences. We organise, sell and settle conferences, summits and festivals — every payment is held safely in escrow until the event is delivered.</p>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">A world of business, communities and experiences. We host our own conferences, summits, awards and community events, and we plan and run events for other companies. Every payment is held safely in escrow until the event is delivered.</p>
           <div class="mt-5 flex items-center gap-2 text-xs text-slate-400"><i data-lucide="shield-check" class="h-4 w-4 text-money-400" aria-hidden="true"></i>PCI-DSS payments · GST invoices · Escrow protected</div>
         </div>
         <!-- FOOTER NAVIGATION HIDDEN: these pages are not published yet.
         <div><h3 class="font-display text-sm font-semibold uppercase tracking-wider text-white">Attend</h3><ul class="mt-4 space-y-2.5 text-sm text-slate-400"><li><a class="hover:text-white" href="events.html">Browse events</a></li><li><a class="hover:text-white" href="tickets.html">My tickets</a></li><li><a class="hover:text-white" href="index.html#how">Refund policy</a></li></ul></div>
         -->
-        <div><h3 class="font-display text-sm font-semibold uppercase tracking-wider text-white">Organise</h3><ul class="mt-4 space-y-2.5 text-sm text-slate-400"><li><a class="hover:text-white" href="#organizers">Sell with Symbris Global</a></li><li><a class="hover:text-white" href="#organizers">Managed events</a></li><li><a class="hover:text-white" href="#money">Payouts & fees</a></li></ul></div>
+        <div><h3 class="font-display text-sm font-semibold uppercase tracking-wider text-white">Services</h3><ul class="mt-4 space-y-2.5 text-sm text-slate-400"><li><a class="hover:text-white" href="index.html#services">Conferences, Expos &amp; Summits</a></li><li><a class="hover:text-white" href="index.html#services">Awards &amp; Recognition</a></li><li><a class="hover:text-white" href="index.html#services">Media &amp; Publications</a></li><li><a class="hover:text-white" href="index.html#services">Communities &amp; Experiential Events</a></li></ul></div>
+        <div><h3 class="font-display text-sm font-semibold uppercase tracking-wider text-white">Organise</h3><ul class="mt-4 space-y-2.5 text-sm text-slate-400"><li><a class="hover:text-white" href="index.html#work-with-us">Events we run for you</a></li><li><a class="hover:text-white" href="index.html#organizers">Sell tickets with us</a></li><li><a class="hover:text-white" href="#money">Payouts & fees</a></li></ul></div>
         <div><h3 class="font-display text-sm font-semibold uppercase tracking-wider text-white">Newsletter</h3><p class="mt-4 text-sm text-slate-400">New events every Friday.</p>
           <form class="mt-3 flex gap-2" onsubmit="event.preventDefault(); UI.toast('Subscribed — see you Friday!'); this.reset();"><label for="nl" class="sr-only">Email address</label><input id="nl" type="email" required placeholder="you@email.com" class="min-h-[44px] w-full rounded-xl border border-white/10 bg-white/5 px-3 text-sm text-white placeholder:text-slate-500 focus:border-brand-400"><button class="min-h-[44px] rounded-xl bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-500">Join</button></form></div>
       </div>
@@ -280,5 +272,5 @@
     icons(); reveal(); pointerFx(); landingGuard();
   }
 
-  window.UI = { logoMark, wordmark, speakerCard, countUp, $, $$, esc, icons, img, toast, eventCard, countdown, reveal, dateRange, mount, openLayer, closeLayer, CATEGORY_ICON, reduced };
+  window.UI = { logoMark, logoLockup, speakerCard, countUp, $, $$, esc, icons, img, toast, eventCard, countdown, reveal, dateRange, mount, openLayer, closeLayer, CATEGORY_ICON, reduced };
 })();
